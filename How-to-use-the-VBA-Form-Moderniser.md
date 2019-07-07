@@ -5,16 +5,20 @@
 
 ## (2) Add code to your userforms
 
-* Ensure all your command buttons have a click method associated with them - for example CommandButton1_Click. This method will be created for you if you right click on a command button (in the editor) and choose "View code".
+* Ensure all your command buttons have a click method associated with them - for example `CommandButton1_Click`. This method will be created for you if you right click on a command button (in the editor) and choose "View code".
 * Change the visibility of these click methods to Public.
 
 * Add this declaration at the top of your userform code:
-`Private p_oLabelControlsManager As CLabelControlsManager`
+```
+Private p_oLabelControlsManager As CLabelControlsManager
+```
 
 * Add this method to your userform code:
-`Private Sub UserForm_MouseMove(ByVal Button As Integer, ByVal Shift As Integer, ByVal X As Single, ByVal Y As Single)
+```
+Private Sub UserForm_MouseMove(ByVal Button As Integer, ByVal Shift As Integer, ByVal X As Single, ByVal Y As Single)
   p_oLabelControlsManager.LabelControls.UpdateControlButtonState
-End Sub`
+End Sub
+```
 
 * Also add this method to your userform code:
 `Public Sub InitiateProperties()
