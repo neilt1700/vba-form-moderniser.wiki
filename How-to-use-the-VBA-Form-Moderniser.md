@@ -14,7 +14,7 @@ Private p_oLabelControlsManager As CLabelControlsManager
 ```
 
 * Add this method to your userform code:
-```Visual Basic
+```VBScript
 Private Sub UserForm_MouseMove(ByVal Button As Integer, ByVal Shift As Integer, ByVal X As Single, ByVal Y As Single)
   p_oLabelControlsManager.LabelControls.UpdateControlButtonState
 End Sub
