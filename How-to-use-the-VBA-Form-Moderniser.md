@@ -9,7 +9,7 @@
 * Change the visibility of these click methods to Public.
 
 * Add this declaration at the top of your userform code:
-```
+```VBScript
 Private p_oLabelControlsManager As CLabelControlsManager
 ```
 
@@ -21,7 +21,8 @@ End Sub
 ```
 
 * Also add this method to your userform code:
-`Public Sub InitiateProperties()
+```VBScript
+Public Sub InitiateProperties()
 
   ModerniseControls Me.Controls
     
@@ -36,16 +37,19 @@ End Sub
   Set p_oLabelControlsManager = Factory.CreateCLabelControlsManager(Me.Controls, _
                                                                     arrLabelControlsOrder)
 
-End Sub`
+End Sub
+```
 
 ## (3) Call the form
 
 * Call the form like this:
-`  Dim oUSampleUserForm As USampleUserForm
+```VBScript
+  Dim oUSampleUserForm As USampleUserForm
   Set oUSampleUserForm = Factory.CreateUSampleUserForm
   
   Set FormModerniserModule.gb_colCurrentUserForms = New Collection
   FormModerniserModule.gb_colCurrentUserForms.Add oUSampleUserForm
   FormModerniserModule.ModerniseForm oUSampleUserForm
   
-  oUSampleUserForm.Show`
+  oUSampleUserForm.Show
+```
