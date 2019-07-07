@@ -5,7 +5,7 @@
 
 ## (2) Add code to your userforms
 
-* Ensure all your command buttons have a click method associated with them - for example CommandButton1_Click. This method will be created for you if right click on a command button (in the editor) and choose "View code".
+* Ensure all your command buttons have a click method associated with them - for example CommandButton1_Click. This method will be created for you if you right click on a command button (in the editor) and choose "View code".
 * Change the visibility of these click methods to Public.
 
 * Add this declaration at the top of your userform code:
