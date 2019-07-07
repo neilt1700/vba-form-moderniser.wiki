@@ -21,7 +21,7 @@ End Sub
 ```
 
 * Also add this method to your userform code:
-```VBScript
+```vbscript
 Public Sub InitiateProperties()
 
   ModerniseControls Me.Controls
