@@ -31,7 +31,7 @@ Public Sub InitiateProperties()
   FormModerniserModule.DefaultButton = "CommandButton1"
   
   Dim arrLabelControlsOrder() As String
-  ' The order of the controls for the purposing of stepping through them using the tab or arrow keys
+  ' The order of the controls for the purpose of stepping through them using the tab or arrow keys
   ' - separated by spaces.
   arrLabelControlsOrder = Split("CommandButton1 CommandButton2")
   
