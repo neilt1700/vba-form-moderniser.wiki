@@ -1,7 +1,8 @@
 ## (1) Add modules into your project
 
 * Add all six class modules into your project.
-* Add the FormModerniserModule, Utility and Factory modules into your project.
+* Add the FormModerniserModule, VFMUtility and VFMFactory modules into your project.
+* Optionally add FormModerniserDevUtility and the appropriate one of FormModerniserDev[PPT|Word|Excel].
 
 ## (2) Add code to your userforms
 
@@ -35,7 +36,7 @@ Public Sub InitiateProperties()
   ' - separated by spaces.
   arrLabelControlsOrder = Split("CommandButton1 CommandButton2")
   
-  Set p_oLabelControlsManager = Factory.CreateCLabelControlsManager(Me.Controls, _
+  Set p_oLabelControlsManager = VFMFactory.CreateCLabelControlsManager(Me.Controls, _
                                                                     arrLabelControlsOrder)
 
 End Sub
