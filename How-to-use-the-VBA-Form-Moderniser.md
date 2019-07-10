@@ -47,7 +47,8 @@ End Sub
 * Call the form like this:
 ```VBScript
   Dim oUSampleUserForm As USampleUserForm
-  Set oUSampleUserForm = Factory.CreateUSampleUserForm
+  Set oUSampleUserForm = New USampleUserForm
+  oUSampleUserForm.InitiateProperties
   
   Set FormModerniserModule.gb_colCurrentUserForms = New Collection
   FormModerniserModule.gb_colCurrentUserForms.Add oUSampleUserForm
