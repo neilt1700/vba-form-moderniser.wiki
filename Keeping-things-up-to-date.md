@@ -7,7 +7,7 @@ The VFMImport procedure imports all FormModerniser-specific modules - checking f
 
 #### Files that this won't import:
 - It doesn't import the FormModerniserDevUtility module itself - if the version of this module differs from the version in the import set, a warning will be shown - and you will need to import the new version manually before being able to continue.
-- Word/Excel/PowerPoint specific files - i.e. FormModerniserDev[PPT|Excel|Word] - which also have to be imported manually: you need to have already imported this module for all of this to work.
+- Word/Excel/PowerPoint specific files - i.e. FormModerniserDev[PPT|Excel|Word] - which also have to be imported manually: you need to have already imported the relevant one of these modules for all of this to work.
 
 #### Module names
 Note that you may end up with renamed modules after running this - e.g. FormModerniserModule1 - you should remove the "1" from the end of the names of any of these.
